@@ -9,6 +9,11 @@ It is the product of years of consulting experience in various projects and aims
 * [Current](https://github.com/testIT-WebTester/webtester-core/blob/master/documentation/README.md)
 * [v1.0.x](https://github.com/testIT-WebTester/webtester-core/blob/releases/1.0.0/documentation/README.md)
 
+### Pre-Release Versions
+
+* [Changelog](https://documentation.novatec-gmbh.de/x/0IFNAQ)
+* [Documentation](https://documentation.novatec-gmbh.de/x/Z4FNAQ)
+
 ### Questions
 In case you have questions contact us on [Gitter](https://gitter.im/testIT-WebTester/webtester-core) or open an [issue](https://github.com/testIT-WebTester/webtester-core/issues).
 
