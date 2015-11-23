@@ -1,15 +1,9 @@
 # Dependencies
 
-Until we are on Maven Central you can download WebTester's artifacts from NovaTec's public repository.
+You can find all of the following artifacts in the [Maven Central Repository](http://search.maven.org/#search|ga|1|g%3A%22info.novatec.testit%22).
 
 ## Maven
 ```xml
-<repository>
-    <id>novatec</id>
-    <name>NovaTec Public Repository</name>
-    <url>http://repository.novatec-gmbh.de/content/repositories/novatec/</url>
-</repository>
-
 <dependency>
     <groupId>info.novatec.testit</groupId>
     <artifactId>webtester-core</artifactId>
@@ -63,12 +57,6 @@ Until we are on Maven Central you can download WebTester's artifacts from NovaTe
 ## Gradle
 
 ```groovy
-repositories {
-    maven {
-        url "http://repository.novatec-gmbh.de/content/repositories/novatec/"
-    }
-}
-
 dependencies {
     testCompile group: 'info.novatec.testit', name: 'webtester-core', version: '1.0.0'
     testCompile group: 'info.novatec.testit', name: 'webtester-support-assertj', version: '1.0.0'
