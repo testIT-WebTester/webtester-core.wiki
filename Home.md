@@ -16,6 +16,3 @@ It is the product of years of consulting experience in various projects and aims
 
 ### Questions
 In case you have questions contact us on [Gitter](https://gitter.im/testIT-WebTester/webtester-core) or open an [issue](https://github.com/testIT-WebTester/webtester-core/issues).
-
-### 
-
