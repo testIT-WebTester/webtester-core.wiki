@@ -7,7 +7,7 @@ It is the product of years of consulting experience in various projects and aims
 ### User Documentation
 
 * [Current](https://github.com/testIT-WebTester/webtester-core/blob/master/documentation/README.md)
-* [v1.0.x](https://github.com/testIT-WebTester/webtester-core/blob/releases/1.0.0/documentation/README.md)
+* [v1.0.x](https://github.com/testIT-WebTester/webtester-core/blob/releases/1.0.x/documentation/README.md)
 
 ### Pre-1.0 Versions
 
