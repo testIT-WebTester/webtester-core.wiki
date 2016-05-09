@@ -1,4 +1,4 @@
-You can find all of the following artefacts in the [Maven Central Repository](http://search.maven.org/#search|ga|1|g%3A%22info.novatec.testit%22).
+You can find all of the following artifacts in the [Maven Central Repository](http://search.maven.org/#search|ga|1|g%3A%22info.novatec.testit%22).
 
 ## Maven
 ```xml
