@@ -10,5 +10,13 @@ It is the product of years of consulting experience in various projects and aims
 * [v1.0.x](https://github.com/testIT-WebTester/webtester-core/blob/releases/1.0.x/documentation/README.md)
 * [v1.1.x](https://github.com/testIT-WebTester/webtester-core/blob/releases/1.1.x/documentation/README.md)
 
+### Which Version to Use?
+
+| WebTester | min. Java Version | max. Selenium Version |
+| --------- | ----------------- | --------------------- |
+| 1.0.x     | Java 6            | 2.46.0                |
+| 1.1.x     | Java 7            | current               |
+| current   | Java 7            | current               |
+
 ### Questions
 In case you have questions contact us on [Gitter](https://gitter.im/testIT-WebTester/webtester-core) or open an [issue](https://github.com/testIT-WebTester/webtester-core/issues).
