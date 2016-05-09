@@ -19,4 +19,4 @@ It is the product of years of consulting experience in various projects and aims
 | current   | Java 7            | current               |
 
 ### Questions
-In case you have questions contact us on [Gitter](https://gitter.im/testIT-WebTester/webtester-core) or open an [issue](https://github.com/testIT-WebTester/webtester-core/issues).
+In case you have questions contact via [e-mail](mailto:webtester@novatec-gmbh.de) or open an [issue](https://github.com/testIT-WebTester/webtester-core/issues).
