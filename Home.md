@@ -16,7 +16,6 @@ It is the product of years of consulting experience in various projects and aims
 | --------- | ----------------- | --------------------- |
 | 1.0.x     | Java 6            | 2.46.0                |
 | 1.1.x     | Java 7            | current               |
-| current   | Java 7            | current               |
 
 ### Release Schedule
 
