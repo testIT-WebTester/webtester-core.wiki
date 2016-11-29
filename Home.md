@@ -23,7 +23,7 @@ It is the product of years of consulting experience in various projects and aims
 | --------- | ------------ | ----- |
 | 1.0.2     | 2016-05-18   | ✓     |
 | 1.1.1     | 2016-05-18   | ✓     |
-| 1.2.0     | Q3 2016      |       |
+| 1.2.0     | Q1 2017      |       |
 
 ### Questions
 In case you have questions contact via [e-mail](mailto:webtester@novatec-gmbh.de) or open an [issue](https://github.com/testIT-WebTester/webtester-core/issues).
