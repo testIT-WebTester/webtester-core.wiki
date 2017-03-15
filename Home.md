@@ -7,8 +7,9 @@ It is the product of years of consulting experience in various projects and aims
 ### User Documentation
 
 * [Current](https://github.com/testIT-WebTester/webtester-core/blob/master/documentation/README.md)
-* [v1.0.x](https://github.com/testIT-WebTester/webtester-core/blob/releases/1.0.x/documentation/README.md)
+* [v1.2.x](https://github.com/testIT-WebTester/webtester-core/blob/releases/1.2.x/documentation/README.md)
 * [v1.1.x](https://github.com/testIT-WebTester/webtester-core/blob/releases/1.1.x/documentation/README.md)
+* [v1.0.x](https://github.com/testIT-WebTester/webtester-core/blob/releases/1.0.x/documentation/README.md)
 
 ### Which Version to Use?
 
@@ -16,6 +17,7 @@ It is the product of years of consulting experience in various projects and aims
 | --------- | ----------------- | --------------------- |
 | 1.0.x     | Java 6            | 2.46.0                |
 | 1.1.x     | Java 7            | current               |
+| 1.2.x     | Java 7            | current               |
 
 ### Release Schedule
 
@@ -23,8 +25,8 @@ It is the product of years of consulting experience in various projects and aims
 | --------- | ------------ | ----- |
 | 1.0.2     | 2016-05-18   | ✓     |
 | 1.1.1     | 2016-05-18   | ✓     |
-| 1.2.0     | Q1 2017      |       |
-| 1.3.0     | 2017         |       |
+| 1.2.0     | 2017-03-16   | ✓     |
+| 1.3.0     | 2017?        |       |
 
 ### Questions
 In case you have questions contact via [e-mail](mailto:webtester@novatec-gmbh.de) or open an [issue](https://github.com/testIT-WebTester/webtester-core/issues).
