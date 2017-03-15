@@ -25,7 +25,7 @@ It is the product of years of consulting experience in various projects and aims
 | --------- | ------------ | ----- |
 | 1.0.2     | 2016-05-18   | ✓     |
 | 1.1.1     | 2016-05-18   | ✓     |
-| 1.2.0     | 2017-03-16   | ✓     |
+| 1.2.0     | 2017-03-16   |       |
 | 1.3.0     | 2017?        |       |
 
 ### Questions
